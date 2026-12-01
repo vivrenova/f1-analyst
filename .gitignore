@@ -1,0 +1,11 @@
+# data: download per README
+data/
+
+# virtual environment: recreate from requirements.txt
+.venv/
+
+# Python cache
+__pycache__/
+
+# secrets
+.env
