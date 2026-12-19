@@ -22,6 +22,7 @@ def main() -> None:
             record = json.loads(stripped)
             rows = conn.execute(text(record["sql"])).all()
             record["answer"] = [list(row) for row in rows]
+            print(f"{record['id']}: {record['answer']}")
             updated_lines.append(json.dumps(record, ensure_ascii=False, default=float))
 
     gold_path.write_text("\n".join(updated_lines) + "\n", encoding="utf-8")
