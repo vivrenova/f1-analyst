@@ -4,6 +4,9 @@ data/
 # virtual environment: recreate from requirements.txt
 .venv/
 
+# VS Code Code Runner: temp file for running a selection
+tempCodeRunnerFile.py
+
 # Python cache
 __pycache__/
 
